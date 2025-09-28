@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Education & Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f0f4f8;
+      color: #333;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+    header {
+      background: linear-gradient(135deg, #333, #4CAF50);
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      animation: slideDown 1s ease-in-out;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s, transform 0.3s;
+    }
+    nav a:hover { 
+      color: #ffeb3b; 
+      transform: scale(1.1);
+    }
+    .container {
+      padding: 30px;
+      animation: fadeUp 1.3s ease-in-out;
+    }
+    .section {
+      margin-bottom: 25px;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    h2 {
+      color: #4CAF50;
+      margin-top: 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background: #45a049;
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes slideDown {
+      from {transform: translateY(-40px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+    @keyframes fadeUp {
+      from {transform: translateY(40px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Education & Projects</h1>
+    <nav>
+      <a href="mywebsite1.html">About</a>
+      <a href="mywebsite2.html">Education & Projects</a>
+      <a href="mywebsite3.html">Hobbies</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>Education</h2>
+      <p><h3>B.Tech Computer Science and Engineering: IIIT Senapati, Manipur (2024-28)</h3></p>
+        <p> Grades: 9.33</p>
+    </div>
+
+    <div class="section" id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>Credit Risk Management Model</li>
+        <li>Portfolio Website</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
